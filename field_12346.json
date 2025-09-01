@@ -1,0 +1,97 @@
+{
+    "project_id": "project12314",
+    "obs_collection": "SKA Early Science",
+    "scheduling_block_id": "M001-20191031-12345",
+    "data_rights": "proprietary",
+    "obs_id": "ivo://skao.int/project12314/M001-20191031-12345/field_12345",
+    "obs_creator_name": "SKAO",
+    "obs_publisher_did": "SRCNet",
+    "obs_title": "Neutral Hydrogen (HI) Observation of Galaxy Cluster, Field 3",
+    "target_name": "Abell 2744",
+    "s_ra": 3.5867,
+    "s_dec": -30.4,
+    "s_fov": 0.5,
+    "instrument_name": "SKA-Mid",
+    "facility_name": "Square Kilometre Array",
+    "em_band": "Radio",
+    "em_min": 0.15,
+    "em_max": 1.0,
+    "t_min": 60672.0,
+    "t_max": 60672.041667,
+    "t_exptime": 3600,
+    "project_group_id": [
+        "project12314_group",
+        "superuser_123"
+    ],
+    "artifacts": [
+        {
+            "product_id": "field_12346-SKA-19571257111",
+            "artifact_id": "field_12346-obs12345_cube_1",
+            "dataproduct_type": "cube",
+            "o_ucd": "phot.flux.density;em.radio",
+            "calib_level": 2,
+            "access_url": "file://staging/data/obs12345_cube_1.fits",
+            "access_format": "image/fits",
+            "access_estsize": 1048576000
+        },
+        {
+            "product_id": "field_12346-SKA-19571257111",
+            "artifact_id": "field_12346-obs12345_cube_2",
+            "dataproduct_type": "cube",
+            "o_ucd": "phot.flux.density;em.radio",
+            "calib_level": 2,
+            "access_url": "file://staging/data/obs12345_cube_2.fits",
+            "access_format": "image/fits",
+            "access_estsize": 1057485000
+        },
+        {
+            "product_id": "field_12346-SKA-19571257113",
+            "artifact_id": "field_12346-obs12347_image",
+            "dataproduct_type": "image",
+            "o_ucd": "phot.flux.density;em.radio",
+            "calib_level": 2,
+            "access_url": "file://staging/data/obs12347_image.fits",
+            "access_format": "image/fits",
+            "access_estsize": 524288000
+        },
+        {
+            "product_id": "field_12346-SKA-764241171",
+            "artifact_id": "field_12346-obs12345_spectrum",
+            "dataproduct_type": "spectrum",
+            "o_ucd": "spect.spectrum;em.radio",
+            "calib_level": 2,
+            "access_url": "file://staging/data/obs12345_spectrum.fits",
+            "access_format": "application/fits",
+            "access_estsize": 262144000
+        },
+        {
+            "product_id": "field_12346-SKA-6124241224",
+            "artifact_id": "field_12346-obs12345_calib_table",
+            "dataproduct_type": "calibration_table",
+            "o_ucd": "phot.flux.density;calib",
+            "calib_level": 2,
+            "access_url": "file://staging/data/obs12345_calib_table.txt",
+            "access_format": "text/plain",
+            "access_estsize": 10485760
+        },
+        {
+            "product_id": "field_12346-SKA-7125411115",
+            "artifact_id": "field_12346-obs12345_raw",
+            "dataproduct_type": "raw_data",
+            "o_ucd": "data.uv;em.radio",
+            "calib_level": 0,
+            "access_url": "file://staging/data/obs12345_raw.ms",
+            "access_format": "application/octet-stream",
+            "access_estsize": 4294967296
+        },
+        {
+            "product_id": "field_12346-SKA-8162315115",
+            "artifact_id": "field_12346-obs12345_noise",
+            "dataproduct_type": "noise_map",
+            "o_ucd": "phot.flux.density;em.radio;stat.stdev",
+            "calib_level": 1,
+            "access_url": "file://staging/data/obs12345_noise.fits",
+            "access_format": "image/fits",
+            "access_estsize": 524288000
+        }
+    ]}
